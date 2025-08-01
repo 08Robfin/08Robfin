@@ -8,11 +8,11 @@ Kinda obsessed with automation, and making stuff “just work.”
 ## 🔧 Projects (aka stuff I made work after breaking it 14 times)
 - **Live Discord Status Website** – pulls my Discord presence and updates my personal site in real time
 - **GitHub Auto Deploy** – every push updates my server instantly, no more dragging files around
-- **Minecraft SMPs** – managed with Pterodactyl.
+- **Minecraft SMPs** – managed with Pufferpanel.
 - **Self-Hosting Everything** – Nextcloud, websites, Discord bots, maybe your mom’s blog next
 
 ## 🔗 Links
-- 🌐 Website: [robfin.no](https://robfin.no)
+- 🌐 Website: [robfin.no](https://www.robfin.no)
 - 💬 Discord: `robfin`
 - 🗂️ GitHub: [08Robfin](https://github.com/08Robfin)
 
