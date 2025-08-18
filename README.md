@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Robin
 
-I'm into servers, websites, and Linux.  
+I'm into servers, websites, and other stuff i cant remember now.  
 Kinda obsessed with automation, and making stuff “just work.”
 
 🔐 Care way too much about ethical tech, security, and not feeding big corp, socialism hits hard.
@@ -9,7 +9,7 @@ Kinda obsessed with automation, and making stuff “just work.”
 - **Live Discord Status Website** – pulls my Discord presence and updates my personal site in real time
 - **GitHub Auto Deploy** – every push updates my server instantly, no more dragging files around
 - **Minecraft SMPs** – managed with Pufferpanel.
-- **Self-Hosting Everything** – Nextcloud, websites, Discord bots, maybe your mom’s blog next
+- **Self-Hosting Everything** – Nextcloud, websites, Discord bots, maybe your mom’s blog next?
 
 ## 🔗 Links
 - 🌐 Website: [robfin.no](https://www.robfin.no)
