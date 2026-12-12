@@ -8,7 +8,7 @@ I’m into servers, self-hosting, and finding ways to make everyday stuff less a
 
 Outside IT, I organize with **Agder Socialist Youth**.
 
-## <img src="assets/server.svg" width="30" height="30" alt="" /> Servers & other stuff
+## <img src="assets/server.svg" width="30" height="30" align="middle" alt="" /> Servers & other stuff
 
 - **Homelab:** Proxmox, Docker, Ubuntu Server, networking, and self-hosting.
 - **Game servers:** Minecraft hosting and PufferPanel on my own hardware.
@@ -17,7 +17,7 @@ Outside IT, I organize with **Agder Socialist Youth**.
 
 I also offer [game server hosting](https://www.robfin.no/hosting) in Norway and [custom 3D printing](https://www.robfin.no/3dprint).
 
-## <img src="assets/award.svg" width="30" height="30" alt="" /> Work & learning
+## <img src="assets/award.svg" width="30" height="30" align="middle" alt="" /> Work & learning
 
 - **IT Worker · University of Agder** — August 2026–present
 - **Information Technology · Tangen videregående skole** — 2024–2026
@@ -26,7 +26,7 @@ I also offer [game server hosting](https://www.robfin.no/hosting) in Norway and 
 
 [Experience & certifications →](https://www.robfin.no/#experience)
 
-## <img src="assets/heart.svg" width="30" height="30" alt="" /> What matters to me
+## <img src="assets/heart.svg" width="30" height="30" align="middle" alt="" /> What matters to me
 
 **People over profit. Privacy by default. More control over the tools we depend on.**
 
