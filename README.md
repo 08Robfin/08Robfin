@@ -12,7 +12,7 @@ Outside IT, I organize with **Agder Socialist Youth**.
 
 - **Homelab:** Proxmox, Docker, Ubuntu Server, networking, and self-hosting.
 - **Game servers:** Minecraft hosting and PufferPanel on my own hardware.
-- **Systems I’ve used:** Windows 10/11, Fedora, Zorin OS, and Pi-hole.
+- **Systems I’ve used:** Windows 10/11, Fedora, Zorin OS, Ubuntu and CachyOS.
 - **3D printing:** Turning digital models into actual things.
 
 I also offer [game server hosting](https://www.robfin.no/hosting) in Norway and [custom 3D printing](https://www.robfin.no/3dprint).
