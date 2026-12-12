@@ -1,33 +1,37 @@
-# <span style="color:blue">👋 Hi, I'm Robin</span>.
+# Hi, I’m Robin.
 
-I'm into servers, websites, and other stuff i cant remember now.  
-Kinda obsessed with automation, and making stuff “just work.”
+IT at the **University of Agder** · Homelab tinkerer · Based in Norway
 
-🔐 Care way too much about ethical tech, security, and not feeding big corp, socialism hits hard.
+[Website](https://www.robfin.no) · [LinkedIn](https://www.linkedin.com/in/robinfinnestad/) · [Discord server](https://discord.gg/7XVMssR9Be)
 
-## 🔗 Links
-- 🌐 Website: [robfin.no](https://www.robfin.no)
-- 💬 Discord: `robfin`
-- 🗂️ GitHub: [08Robfin](https://github.com/08Robfin)
+I’m into servers, self-hosting, and finding ways to make everyday stuff less annoying. Kinda obsessed with automation and making things just work.
 
-## 🔨Skills
-### 🖥️ OS
-![Windows](https://img.shields.io/badge/-WINDOWS_10/11-444444?labelColor=0A66C2&logo=windows11&logoColor=white&style=for-the-badge)
-![Fedora](https://img.shields.io/badge/-FEDORA-444444?labelColor=0A66C2&logo=fedora&logoColor=white&style=for-the-badge)
-![Zorin](https://img.shields.io/badge/-ZORIN_OS-444444?labelColor=0A66C2&logo=zorin&logoColor=white&style=for-the-badge)
-![Proxmox](https://img.shields.io/badge/-PROXMOX-444444?labelColor=0A66C2&logo=proxmox&logoColor=white&style=for-the-badge)
+Outside IT, I organize with **Agder Socialist Youth**.
 
+## <img src="assets/server.svg" width="30" height="30" alt="" /> Servers & other stuff
 
-### 🏠 Homelab Experience
-![Proxmox](https://img.shields.io/badge/-PROXMOX-444444?labelColor=0A66C2&logo=proxmox&logoColor=white&style=for-the-badge)
-![Docker](https://img.shields.io/badge/-DOCKER-444444?labelColor=0A66C2&logo=docker&logoColor=white&style=for-the-badge)
-![Ubuntu Server](https://img.shields.io/badge/-UBUNTU_SERVER-444444?labelColor=0A66C2&logo=ubuntu&logoColor=white&style=for-the-badge)
-![PufferPanel](https://img.shields.io/badge/-PUFFERPANEL-444444?labelColor=0A66C2&logo=docker&logoColor=white&style=for-the-badge)
-![Minecraft](https://img.shields.io/badge/-MINECRAFT-444444?labelColor=0A66C2&logo=minecraft&logoColor=white&style=for-the-badge)
-![PiHole](https://img.shields.io/badge/-PI_HOLE-444444?labelColor=0A66C2&logo=pi-hole&logoColor=white&style=for-the-badge)
+- **Homelab:** Proxmox, Docker, Ubuntu Server, networking, and self-hosting.
+- **Game servers:** Minecraft hosting and PufferPanel on my own hardware.
+- **Systems I’ve used:** Windows 10/11, Fedora, Zorin OS, and Pi-hole.
+- **3D printing:** Turning digital models into actual things.
 
-### 🎓 Certification
-![Google](https://img.shields.io/badge/-GOOGLE_IT_SUPPORT-444444?labelColor=0A66C2&logo=google&logoColor=white&style=for-the-badge)
+I also offer [game server hosting](https://www.robfin.no/hosting) in Norway and [custom 3D printing](https://www.robfin.no/3dprint).
 
-### 🏫 Education
-![Education](https://img.shields.io/badge/-2_YEARS_INFORMATION_TECHNOLOGY_@_TANGEN_VIDEREGÅENDE_SKOLE-444444?labelColor=0A66C2&logo=google-scholar&logoColor=white&style=for-the-badge)
+## <img src="assets/award.svg" width="30" height="30" alt="" /> Work & learning
+
+- **IT Worker · University of Agder** — August 2026–present
+- **Information Technology · Tangen videregående skole** — 2024–2026
+- **Google IT Support** — completed November 2025
+- **Bambu Lab Academy** — A1 and P2S courses, 2026
+
+[Experience & certifications →](https://www.robfin.no/#experience)
+
+## <img src="assets/heart.svg" width="30" height="30" alt="" /> What matters to me
+
+**People over profit. Privacy by default. More control over the tools we depend on.**
+
+I like self-hosting because I want to understand and control what I run. I care about ethical tech, open infrastructure, and making useful things accessible. Democratic socialism is a big part of how I see the world, and that carries over into my politics and community work in Agder.
+
+## Contact
+
+Contact me on Discord as **`robfin`**, or send me an email at **[kontakt@robfin.no](mailto:kontakt@robfin.no)**.
